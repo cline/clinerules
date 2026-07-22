@@ -1,6 +1,6 @@
 ---
 description: Stop Cline from shipping generic UI by requiring product evidence, an explicit design contract, complete interaction states, and a hard finish gate.
-author: https://github.com/samuelbushi
+author: https://github.com/uizze
 version: 1.0
 category: "Web Development"
 tags: ["ui-design", "frontend", "design-system", "responsive", "accessibility", "anti-slop"]
